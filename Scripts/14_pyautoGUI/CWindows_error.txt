@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:/Users/Administrator/PycharmProjects/Venv_Demo1/venv/Scripts/MY_Scripts/14_pyautoGUI/06_test.py", line 56, in <module>
+    cW.SetAsForegroundWindow()
+  File "C:/Users/Administrator/PycharmProjects/Venv_Demo1/venv/Scripts/MY_Scripts/14_pyautoGUI/06_test.py", line 19, in SetAsForegroundWindow
+    win32gui.SetForegroundWindow(self._hwnd)
+pywintypes.error: (0, 'SetForegroundWindow', 'No error message is available')

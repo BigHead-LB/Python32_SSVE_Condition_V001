@@ -1,0 +1,5 @@
+#switch run picture
+close1_picture="C:\Users\Administrator\Pictures\temp\5000\close1.png"
+close2_picture="C:\Users\Administrator\Pictures\temp\5000\close2.png"
+open1_picture="C:\Users\Administrator\Pictures\temp\5000\open1.png"
+open2_picture="C:\Users\Administrator\Pictures\temp\5000\open2.png"

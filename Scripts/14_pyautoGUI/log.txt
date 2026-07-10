@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:/Users/Administrator/PycharmProjects/Venv_Demo1/venv/Scripts/MY_Scripts/14_pyautoGUI/06_test.py", line 43, in main
+    cW.SetAsForegroundWindow()
+  File "C:/Users/Administrator/PycharmProjects/Venv_Demo1/venv/Scripts/MY_Scripts/14_pyautoGUI/06_test.py", line 10, in SetAsForegroundWindow
+    win32gui.SetForegroundWindow(self._hwnd)
+pywintypes.error: (1400, 'SetForegroundWindow', '无效的窗口句柄。')

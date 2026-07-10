@@ -1,0 +1,1609 @@
+
+  
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Art wallpapers, desktop backgrounds hd, pictures and images</title>
+    <meta content="" name="author">
+    <meta content="Best hd wallpapers of art, desktop backgrounds for pc &amp; mac, laptop, tablet, mobile phone" name="description">
+    <meta content="" name="keywords">
+    <meta content="telephone=no" name="format-detection">
+    <meta name="robots" content="noodp, noydir">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="HandheldFriendly" content="true">
+    <meta content="IE=edge" http-equiv="X-UA-Compatible">
+
+    <link href="/public/css/main.min.css?v=4764ef4d4" rel="stylesheet" type="text/css">
+    
+
+    <meta property="og:title" content="Art wallpapers, desktop backgrounds hd, pictures and images" />
+    <meta property="og:url" content="https://wallpaperscraft.com/catalog/art/page75" />
+    <meta property="og:description" content="Best hd wallpapers of art, desktop backgrounds for pc &amp; mac, laptop, tablet, mobile phone" />
+    <meta property="twitter:description" content="Best hd wallpapers of art, desktop backgrounds for pc &amp; mac, laptop, tablet, mobile phone" />
+
+    <link rel="image_src" href="" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/public/img/general/favicon.ico?v=4764ef4d4">
+    <script>
+      (function(H){H.className=H.className.replace(/\bno-js\b/,'js')})(document.documentElement)
+    </script>
+
+  </head>
+  <body class="">
+    <div class="l-wrapper">
+
+    
+
+
+  
+
+
+
+  
+
+
+<header class="l-header JS-Menu">
+  <div class="l-layout">
+    <div class="header JS-MobileSearch">
+      <div class="header__item header__menu gui-visible-mobile">
+        <span class="header__menu-button gui-icon gui-icon_menu JS-Menu-Button"></span>
+      </div>
+      <div class="header__item header__logo">
+        <a href="/"><img class="logo" src="/public/img/general/logo.png?v=4764ef4d4" alt="WallpapersCraft"/></a>
+      </div>
+      <div class="header__item header__search">
+        <form class="search JS-SearchForm" action="/search/">
+  <span class="search__toggler gui-visible-mobile JS-MobileSearch-Toggler"></span>
+  
+  <input class="input search__input JS-SearchForm-Input" name="query" type="text" placeholder="Search" />
+  <button class="search__submit" type="submit" title="Search">
+    <span class="gui-icon gui-icon_search"></span>
+  </button>
+</form>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="menu  gui-visible-mobile JS-Menu-Body">
+    <form
+      class="menu__form JS-MenuFilter"
+      data-menufilter-params="{
+        'template': 'category/sort/resolution'
+      }"
+      action="/">
+      <ul class="menu__list l-layout">
+        <li class="menu__item JS-SelectWrapper">
+          <div class="menu__value">Category: <span class="JS-SelectWrapper-Value"></span></div>
+          <select class="menu__select JS-SelectWrapper-Select JS-MenuFilter-Select" data-menufilter-type="category">
+            
+              
+            
+              <option value="/all" selected> all  </option>
+            
+                <option value="/catalog/3d" > 3D </option>
+            
+                <option value="/catalog/abstract" > Abstract </option>
+            
+                <option value="/catalog/animals" > Animals </option>
+            
+                <option value="/catalog/anime" > Anime </option>
+            
+                <option value="/catalog/art" selected> Art </option>
+            
+                <option value="/catalog/black" > Black </option>
+            
+                <option value="/catalog/black_and_white" > Black and white </option>
+            
+                <option value="/catalog/cars" > Cars </option>
+            
+                <option value="/catalog/city" > City </option>
+            
+                <option value="/catalog/dark" > Dark </option>
+            
+                <option value="/catalog/fantasy" > Fantasy </option>
+            
+                <option value="/catalog/flowers" > Flowers </option>
+            
+                <option value="/catalog/food" > Food </option>
+            
+                <option value="/catalog/halloween" > üéÉ üëª Halloween </option>
+            
+                <option value="/catalog/holidays" > Holidays </option>
+            
+                <option value="/catalog/love" > Love </option>
+            
+                <option value="/catalog/macro" > Macro </option>
+            
+                <option value="/catalog/minimalism" > Minimalism </option>
+            
+                <option value="/catalog/motorcycles" > Motorcycles </option>
+            
+                <option value="/catalog/music" > Music </option>
+            
+                <option value="/catalog/nature" > Nature </option>
+            
+                <option value="/catalog/other" > Other </option>
+            
+                <option value="/catalog/space" > Space </option>
+            
+                <option value="/catalog/sport" > Sport </option>
+            
+                <option value="/catalog/hi-tech" > Technologies </option>
+            
+                <option value="/catalog/textures" > Textures </option>
+            
+                <option value="/catalog/vector" > Vector </option>
+            
+                <option value="/catalog/words" > Words </option>
+            
+          </select>
+        </li>
+        <li class="menu__item JS-SelectWrapper">
+          <div class="menu__value">Resolution: <span class="JS-SelectWrapper-Value"></span></div>
+          <select class="menu__select JS-SelectWrapper-Select JS-MenuFilter-Select" data-menufilter-type="resolution">
+            <option value="" selected > any  </option>
+            
+              <option value="1350x2400" > iPhone 8&#43;, 7&#43;, 6S&#43;, 6&#43; </option>
+            
+              <option value="938x1668" > iPhone 8, 7, 6S, 6 </option>
+            
+              <option value="800x1420" > iPhone SE, 5S, 5C, 5 </option>
+            
+              <option value="800x1200" > iPhone 4S, 4 </option>
+            
+              <option value="3840x2400" > 3840x2400 </option>
+            
+              <option value="3840x2160" > 3840x2160 </option>
+            
+              <option value="3415x3415" > 3415x3415 </option>
+            
+              <option value="2780x2780" > 2780x2780 </option>
+            
+              <option value="2560x1600" > 2560x1600 </option>
+            
+              <option value="2560x1440" > 2560x1440 </option>
+            
+              <option value="2560x1080" > 2560x1080 </option>
+            
+              <option value="2560x1024" > 2560x1024 </option>
+            
+              <option value="2160x3840" > 2160x3840 </option>
+            
+              <option value="2048x1152" > 2048x1152 </option>
+            
+              <option value="1920x1200" > 1920x1200 </option>
+            
+              <option value="1920x1080" > 1920x1080 </option>
+            
+              <option value="1680x1050" > 1680x1050 </option>
+            
+              <option value="1600x1200" > 1600x1200 </option>
+            
+              <option value="1600x900" > 1600x900 </option>
+            
+              <option value="1440x2560" > 1440x2560 </option>
+            
+              <option value="1440x900" > 1440x900 </option>
+            
+              <option value="1400x1050" > 1400x1050 </option>
+            
+              <option value="1366x768" > 1366x768 </option>
+            
+              <option value="1280x1280" > 1280x1280 </option>
+            
+              <option value="1280x1024" > 1280x1024 </option>
+            
+              <option value="1280x960" > 1280x960 </option>
+            
+              <option value="1280x800" > 1280x800 </option>
+            
+              <option value="1280x720" > 1280x720 </option>
+            
+              <option value="1152x864" > 1152x864 </option>
+            
+              <option value="1080x1920" > 1080x1920 </option>
+            
+              <option value="1024x768" > 1024x768 </option>
+            
+              <option value="1024x600" > 1024x600 </option>
+            
+              <option value="960x544" > 960x544 </option>
+            
+              <option value="800x1280" > 800x1280 </option>
+            
+              <option value="800x600" > 800x600 </option>
+            
+              <option value="720x1280" > 720x1280 </option>
+            
+              <option value="540x960" > 540x960 </option>
+            
+              <option value="480x854" > 480x854 </option>
+            
+              <option value="480x800" > 480x800 </option>
+            
+              <option value="360x640" > 360x640 </option>
+            
+              <option value="320x480" > 320x480 </option>
+            
+              <option value="320x240" > 320x240 </option>
+            
+              <option value="240x400" > 240x400 </option>
+            
+              <option value="240x320" > 240x320 </option>
+            
+          </select>
+        </li>
+        <li class="menu__item JS-SelectWrapper">
+          <div class="menu__value">Sort: <span class="JS-SelectWrapper-Value"></span></div>
+          <select class="menu__select JS-SelectWrapper-Select JS-MenuFilter-Select" data-menufilter-type="sort">
+            <option value="date" > Date </option>
+            <option value="downloads"  >Downloads</option>
+            <option value="ratings" >Ratings</option>
+          </select>
+        </li>
+      </ul>
+      <button class="menu__submit JS-MenuFilter-Apply" type="button">show</button>
+    </form>
+  </div>
+</header>
+
+
+    
+      <div class="banner gui-visible-mobile">
+          
+            <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-8368670567407840"
+data-ad-slot="5781356944"
+data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+          
+      </div>
+    
+
+    <div class="l-body">
+
+
+  <div class="banner gui-hidden-mobile banner_top-margin">
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-8368670567407840"
+data-ad-slot="3019773295"
+data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  </div>
+
+  <div class="l-layout l-layout_wide">
+    <div class="content gui-row">
+      <div class="content-sidebar gui-hidden-mobile JS-Fix">
+  <div class="JS-Fix-Target">
+    <div class="filters">
+
+      <a class="filters__heading" href="/">All</a>
+
+      <ul class="filters__list JS-Filters">
+
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/3d">
+              3D<span class="filter__count">1350</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/abstract">
+              Abstract<span class="filter__count">11750</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/animals">
+              Animals<span class="filter__count">17056</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/anime">
+              Anime<span class="filter__count">4937</span>
+            </a>
+
+          </li>
+        
+          <li class="filter filter_selected">
+            <a class="filter__link" href="/catalog/art">
+              Art<span class="filter__count">4094</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/black">
+              Black<span class="filter__count">434</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/black_and_white">
+              Black and white<span class="filter__count">2737</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/cars">
+              Cars<span class="filter__count">7062</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/city">
+              City<span class="filter__count">6990</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/dark">
+              Dark<span class="filter__count">6852</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/fantasy">
+              Fantasy<span class="filter__count">399</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/flowers">
+              Flowers<span class="filter__count">7985</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/food">
+              Food<span class="filter__count">4490</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/halloween">
+              üéÉ üëª Halloween<span class="filter__count">434</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/holidays">
+              Holidays<span class="filter__count">1516</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/love">
+              Love<span class="filter__count">1029</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/macro">
+              Macro<span class="filter__count">10603</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/minimalism">
+              Minimalism<span class="filter__count">1253</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/motorcycles">
+              Motorcycles<span class="filter__count">1055</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/music">
+              Music<span class="filter__count">614</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/nature">
+              Nature<span class="filter__count">32529</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/other">
+              Other<span class="filter__count">13983</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/space">
+              Space<span class="filter__count">2088</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/sport">
+              Sport<span class="filter__count">864</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/hi-tech">
+              Technologies<span class="filter__count">312</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/textures">
+              Textures<span class="filter__count">4364</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/vector">
+              Vector<span class="filter__count">1223</span>
+            </a>
+
+          </li>
+        
+          <li class="filter ">
+            <a class="filter__link" href="/catalog/words">
+              Words<span class="filter__count">2238</span>
+            </a>
+
+          </li>
+        
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+      <div class="content-main">
+        <h1 class="gui-heading">
+          <span class="gui-heading__toolbar gui-hidden-mobile">
+            <span class="gui-heading__title">Art wallpapers hd</span>
+            <span class="gui-heading__filter">
+              <span class="select JS-Select">
+    <span class="select__text">Sort Wallpapers by:</span>
+    <span class="select__body">
+      <a class="gui-link gui-link_toggle select__value JS-Select-Value" href="javascript:;">Ratings</a>
+      <span class="select__dropdown">
+        <ul class="select__list">
+          
+            <li class="select__item">
+              <a class="gui-link gui-link_alt select__link JS-Select-Option " href="/catalog/art/downloads">Downloads</a>
+            </li>
+          
+            <li class="select__item">
+              <a class="gui-link gui-link_alt select__link JS-Select-Option gui-hidden JS-Select-Option-selected" href="/catalog/art">Ratings</a>
+            </li>
+          
+            <li class="select__item">
+              <a class="gui-link gui-link_alt select__link JS-Select-Option " href="/catalog/art/date">Date</a>
+            </li>
+          
+        </ul>
+      </span>
+    </span>
+  </span>
+
+            </span>
+          </span>
+        </h1>
+
+        <div class="wallpapers wallpapers_zoom wallpapers_main">
+
+          <ul class="wallpapers__list ">
+            
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/trees_buildings_road_393656">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/trees_buildings_road_393656_300x168.jpg" alt="Preview wallpaper trees, buildings, road, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;4807
+  </span>
+</span>
+<span class="wallpapers__info">trees, buildings, road</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/tree_forest_trail_391235">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/tree_forest_trail_391235_300x168.jpg" alt="Preview wallpaper tree, forest, trail, glow, silhouette, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;7176
+  </span>
+</span>
+<span class="wallpapers__info">tree, forest, trail</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/street_lamp_light_385482">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/street_lamp_light_385482_300x168.jpg" alt="Preview wallpaper street, lamp, light, rain, buildings, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;3780
+  </span>
+</span>
+<span class="wallpapers__info">street, lamp, light</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/tree_trees_silhouettes_384883">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/tree_trees_silhouettes_384883_300x168.jpg" alt="Preview wallpaper tree, trees, silhouettes, grass, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;4518
+  </span>
+</span>
+<span class="wallpapers__info">tree, trees, silhouettes</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/castle_towers_architecture_378920">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/castle_towers_architecture_378920_300x168.jpg" alt="Preview wallpaper castle, towers, architecture, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;5247
+  </span>
+</span>
+<span class="wallpapers__info">castle, towers, architecture</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/buildings_constructions_spaceships_373075">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/buildings_constructions_spaceships_373075_300x168.jpg" alt="Preview wallpaper buildings, constructions, spaceships, fantasy, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;7127
+  </span>
+</span>
+<span class="wallpapers__info">buildings, constructions, spaceships</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/sand_shadow_sky_352700">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/sand_shadow_sky_352700_300x168.jpg" alt="Preview wallpaper sand, shadow, sky, doorway, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;5538
+  </span>
+</span>
+<span class="wallpapers__info">sand, shadow, sky</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/forest_trees_house_346077">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/forest_trees_house_346077_300x168.jpg" alt="Preview wallpaper forest, trees, house, lights, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;11759
+  </span>
+</span>
+<span class="wallpapers__info">forest, trees, house</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/girl_silhouette_bridge_315946">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/girl_silhouette_bridge_315946_300x168.jpg" alt="Preview wallpaper girl, silhouette, bridge, pipes, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;4498
+  </span>
+</span>
+<span class="wallpapers__info">girl, silhouette, bridge</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/shape_triangles_edges_314298">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/shape_triangles_edges_314298_300x168.jpg" alt="Preview wallpaper shape, triangles, edges, glow, art, blue">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;5505
+  </span>
+</span>
+<span class="wallpapers__info">shape, triangles, edges</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/tree_circle_glow_291528">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/tree_circle_glow_291528_300x168.jpg" alt="Preview wallpaper tree, circle, glow, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;5232
+  </span>
+</span>
+<span class="wallpapers__info">tree, circle, glow</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/girl_flute_grass_282303">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/girl_flute_grass_282303_300x168.jpg" alt="Preview wallpaper girl, flute, grass, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;2264
+  </span>
+</span>
+<span class="wallpapers__info">girl, flute, grass</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/rider_horse_silhouettes_275604">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/rider_horse_silhouettes_275604_300x168.jpg" alt="Preview wallpaper rider, horse, silhouettes, slope, mountains, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;4774
+  </span>
+</span>
+<span class="wallpapers__info">rider, horse, silhouettes</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/boat_shore_sea_270922">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/boat_shore_sea_270922_300x168.jpg" alt="Preview wallpaper boat, shore, sea, waves, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;3603
+  </span>
+</span>
+<span class="wallpapers__info">boat, shore, sea</span>
+
+    </a>
+  </li>
+
+  <li class="wallpapers__item" style="width: 300px">
+    <a class="wallpapers__link" href="/wallpaper/castle_ruins_light_266644">
+      <span class="wallpapers__canvas">
+  <img class="wallpapers__image" src="https://images.wallpaperscraft.com/image/single/castle_ruins_light_266644_300x168.jpg" alt="Preview wallpaper castle, ruins, light, glow, art">
+</span>
+<span class="wallpapers__info">
+  <span class="wallpapers__info-rating">
+    
+     <span class="gui-icon gui-icon_rating"></span>&nbsp;7.1
+    
+  </span>
+  1280x720
+  <span class="wallpapers__info-downloads">
+     <span class="gui-icon gui-icon_download"></span>&nbsp;5636
+  </span>
+</span>
+<span class="wallpapers__info">castle, ruins, light</span>
+
+    </a>
+  </li>
+
+
+          </ul>
+
+        </div>
+
+        
+  
+  <div class="pager">
+    <ul class="pager__list">
+      
+        <li class="pager__item pager__item_first-page">
+          <a class="pager__link" href="/catalog/art">First<span class="gui-hidden-mobile"> page</span></a>
+        </li>
+        <li class="pager__item">
+          <a class="pager__link" href="/catalog/art/page74">‚Üê</a>
+        </li>
+      
+
+      
+        <li class="pager__item">
+          <a class="pager__link" href="/catalog/art/page74">74 </a>
+        </li>
+      
+
+      <li class="pager__item pager__item_selected">
+        <span class="pager__link">75</span>
+      </li>
+
+      
+        <li class="pager__item">
+          <a class="pager__link" href="/catalog/art/page76">76</a>
+        </li>
+      
+
+      
+        <li class="pager__item">
+          <a class="pager__link" href="/catalog/art/page76">‚Üí</a>
+        </li>
+        <li class="pager__item pager__item_last-page">
+          <a class="pager__link" href="/catalog/art/page273">Last<span class="gui-hidden-mobile"> page</span></a>
+        </li>
+      
+    </ul>
+  </div>
+  
+
+
+        <div class="banner banner_bottom gui-hidden-mobile">
+          <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-8368670567407840"
+data-ad-slot="1256223342"
+data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+        </div>
+
+        <div class="gui-toggler l-layout gui-visible-mobile JS-Toggler" data-toggler-params="{'cssActiveElement': 'gui-toggler_active'}" data-toggler-events="{'toggler:activate': 'slideDown', 'toggler:inactivate': 'slideUp'}">
+  <a class="gui-toggler__switcher JS-Toggler-Switcher" href="javascript:;">
+    <span class="gui-toggler__switcher-text">Show tags</span>
+    <span class="gui-toggler__switcher-text gui-toggler__switcher-text_alt">Hide tags</span>
+  </a>
+  <div class="gui-toggler__content JS-Toggler-Content">
+    <div class="tags">
+      
+        
+        <a style="font-size:130%;" href="/tag/angel">angel</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/art">art</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/aston%20martin">aston martin</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/autumn">autumn</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/black">black</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/blonde">blonde</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/brunette">brunette</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/bugatti">bugatti</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/cat">cat</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/dog">dog</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/dragon">dragon</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/ferrari">ferrari</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/funny">funny</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/galaxy">galaxy</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/heart">heart</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/kitten">kitten</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/lamborghini">lamborghini</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/lion">lion</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/love">love</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/minimalism">minimalism</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/owl">owl</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/puppy">puppy</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/robot">robot</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/rose">rose</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/sea">sea</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/sky">sky</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/spring">spring</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/stars">stars</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/summer">summer</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/sun">sun</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/tiger">tiger</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/white">white</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/winter">winter</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/wolf">wolf</a>
+      
+        
+        <a style="font-size:130%;" href="/tag/zombie">zombie</a>
+      
+
+    </div>
+  </div>
+</div>
+
+
+<div class="l-mb-layout gui-hidden-mobile">
+  <div class="tags">
+    
+    <a style="font-size:130%;" href='/tag/angel'>angel</a>
+    
+    <a style="font-size:130%;" href='/tag/art'>art</a>
+    
+    <a style="font-size:130%;" href='/tag/aston%20martin'>aston martin</a>
+    
+    <a style="font-size:130%;" href='/tag/autumn'>autumn</a>
+    
+    <a style="font-size:130%;" href='/tag/black'>black</a>
+    
+    <a style="font-size:130%;" href='/tag/blonde'>blonde</a>
+    
+    <a style="font-size:130%;" href='/tag/brunette'>brunette</a>
+    
+    <a style="font-size:130%;" href='/tag/bugatti'>bugatti</a>
+    
+    <a style="font-size:130%;" href='/tag/cat'>cat</a>
+    
+    <a style="font-size:130%;" href='/tag/dog'>dog</a>
+    
+    <a style="font-size:130%;" href='/tag/dragon'>dragon</a>
+    
+    <a style="font-size:130%;" href='/tag/ferrari'>ferrari</a>
+    
+    <a style="font-size:130%;" href='/tag/funny'>funny</a>
+    
+    <a style="font-size:130%;" href='/tag/galaxy'>galaxy</a>
+    
+    <a style="font-size:130%;" href='/tag/heart'>heart</a>
+    
+    <a style="font-size:130%;" href='/tag/kitten'>kitten</a>
+    
+    <a style="font-size:130%;" href='/tag/lamborghini'>lamborghini</a>
+    
+    <a style="font-size:130%;" href='/tag/lion'>lion</a>
+    
+    <a style="font-size:130%;" href='/tag/love'>love</a>
+    
+    <a style="font-size:130%;" href='/tag/minimalism'>minimalism</a>
+    
+    <a style="font-size:130%;" href='/tag/owl'>owl</a>
+    
+    <a style="font-size:130%;" href='/tag/puppy'>puppy</a>
+    
+    <a style="font-size:130%;" href='/tag/robot'>robot</a>
+    
+    <a style="font-size:130%;" href='/tag/rose'>rose</a>
+    
+    <a style="font-size:130%;" href='/tag/sea'>sea</a>
+    
+    <a style="font-size:130%;" href='/tag/sky'>sky</a>
+    
+    <a style="font-size:130%;" href='/tag/spring'>spring</a>
+    
+    <a style="font-size:130%;" href='/tag/stars'>stars</a>
+    
+    <a style="font-size:130%;" href='/tag/summer'>summer</a>
+    
+    <a style="font-size:130%;" href='/tag/sun'>sun</a>
+    
+    <a style="font-size:130%;" href='/tag/tiger'>tiger</a>
+    
+    <a style="font-size:130%;" href='/tag/white'>white</a>
+    
+    <a style="font-size:130%;" href='/tag/winter'>winter</a>
+    
+    <a style="font-size:130%;" href='/tag/wolf'>wolf</a>
+    
+    <a style="font-size:130%;" href='/tag/zombie'>zombie</a>
+    
+  </div>
+</div>
+
+
+      </div>
+
+      <div class="content-sidebar content-sidebar_shift gui-hidden-mobile JS-Fix">
+  <div class="JS-Fix-Target">
+    <div class="filters">
+
+  <span class="filters__heading">Resolution</span>
+
+      
+
+      <ul class="filters__list JS-Filters">
+
+        
+            <li class="filters__toggler JS-Toggler"
+                data-toggler-params="{'cssActiveElement': 'filters__toggler_active'}"
+                data-toggler-events="{'toggler:activate': 'closeFilters'}">
+              <div class="filter">
+                <a class="filter__link filters__toggler-switcher JS-Toggler-Switcher" href="javascript:;">
+                  <span class="filters__toggler-text">Mobile</span>
+                </a>
+              </div>
+              <div class="filters__toggler-content">
+                <ul class="filters__list">
+
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2160x3840">
+                        2160x3840
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1440x2560">
+                        1440x2560
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1366x768">
+                        1366x768
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1080x1920">
+                        1080x1920
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1024x600">
+                        1024x600
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/960x544">
+                        960x544
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/800x1280">
+                        800x1280
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/800x600">
+                        800x600
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/720x1280">
+                        720x1280
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/540x960">
+                        540x960
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/480x854">
+                        480x854
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/480x800">
+                        480x800
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/360x640">
+                        360x640
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/320x480">
+                        320x480
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/320x240">
+                        320x240
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/240x400">
+                        240x400
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/240x320">
+                        240x320
+                      </a>
+                    </li>
+                  
+
+                </ul>
+              </div>
+            </li>
+        
+            <li class="filters__toggler JS-Toggler"
+                data-toggler-params="{'cssActiveElement': 'filters__toggler_active'}"
+                data-toggler-events="{'toggler:activate': 'closeFilters'}">
+              <div class="filter">
+                <a class="filter__link filters__toggler-switcher JS-Toggler-Switcher" href="javascript:;">
+                  <span class="filters__toggler-text">Apple</span>
+                </a>
+              </div>
+              <div class="filters__toggler-content">
+                <ul class="filters__list">
+
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/3415x3415">
+                        3415x3415
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2780x2780">
+                        2780x2780
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1350x2400">
+                        1350x2400
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1280x1280">
+                        1280x1280
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/938x1668">
+                        938x1668
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/800x1420">
+                        800x1420
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/800x1200">
+                        800x1200
+                      </a>
+                    </li>
+                  
+
+                </ul>
+              </div>
+            </li>
+        
+            <li class="filters__toggler JS-Toggler"
+                data-toggler-params="{'cssActiveElement': 'filters__toggler_active'}"
+                data-toggler-events="{'toggler:activate': 'closeFilters'}">
+              <div class="filter">
+                <a class="filter__link filters__toggler-switcher JS-Toggler-Switcher" href="javascript:;">
+                  <span class="filters__toggler-text">Fullscreen</span>
+                </a>
+              </div>
+              <div class="filters__toggler-content">
+                <ul class="filters__list">
+
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1600x1200">
+                        1600x1200
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1400x1050">
+                        1400x1050
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1280x1024">
+                        1280x1024
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1280x960">
+                        1280x960
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1152x864">
+                        1152x864
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1024x768">
+                        1024x768
+                      </a>
+                    </li>
+                  
+
+                </ul>
+              </div>
+            </li>
+        
+            <li class="filters__toggler JS-Toggler"
+                data-toggler-params="{'cssActiveElement': 'filters__toggler_active'}"
+                data-toggler-events="{'toggler:activate': 'closeFilters'}">
+              <div class="filter">
+                <a class="filter__link filters__toggler-switcher JS-Toggler-Switcher" href="javascript:;">
+                  <span class="filters__toggler-text">Widescreen</span>
+                </a>
+              </div>
+              <div class="filters__toggler-content">
+                <ul class="filters__list">
+
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/3840x2400">
+                        3840x2400
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/3840x2160">
+                        3840x2160
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2560x1600">
+                        2560x1600
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2560x1440">
+                        2560x1440
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2560x1080">
+                        2560x1080
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2560x1024">
+                        2560x1024
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/2048x1152">
+                        2048x1152
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1920x1200">
+                        1920x1200
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1920x1080">
+                        1920x1080
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1680x1050">
+                        1680x1050
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1600x900">
+                        1600x900
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1440x900">
+                        1440x900
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1280x800">
+                        1280x800
+                      </a>
+                    </li>
+                  
+                    <li class="filter ">
+                      <a class="filter__link" href="/catalog/art/1280x720">
+                        1280x720
+                      </a>
+                    </li>
+                  
+
+                </ul>
+              </div>
+            </li>
+        
+
+  </ul>
+</div>
+
+    <div class="app">
+  <ul class="app__list">
+    <li class="app__item">
+      <a class="app__link" href="https://apps.apple.com/app/apple-store/id1348676585?pt=119120774&amp;ct=wallpaperscraft_site&amp;mt=8" target="_blank">
+        <img src="/public/img/general/icons/app.svg" width="130px" />
+      </a>
+    </li>
+    <li class="app__item">
+      <a class="app__link" href="https://play.google.com/store/apps/details?id=com.wallpaperscraft.stylecraft&referrer=utm_source%3Dwallpaperscraft_site" target="_blank">
+        <img src="/public/img/general/icons/google.svg" width="130px" />
+      </a>
+    </li>
+    <li class="app__item app__item_social">
+      <a class="app__link" href="https://www.tiktok.com/@wallcraftapp" target="_blank">
+        <img src="/public/img/general/icons/tiktok.svg" width="130px" />
+      </a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+</div>
+
+    </div>
+  </div>
+        <div class="banner banner_bottom gui-visible-mobile">
+          
+            <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-8368670567407840"
+data-ad-slot="2374742203"
+data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+          
+        </div>
+        <div class="promo gui-hidden-mobile">
+          <div class="promo__text">
+            <span>Get</span>
+            <img class="promo__logo" src="/public/img/general/icons/app-logo.svg"/>
+            <span>Wallcraft app for your phone</span>
+            <a class="promo__link" href="https://play.google.com/store/apps/details?id=com.wallpaperscraft.stylecraft&referrer=utm_source%3Dwallpaperscraft_site%26utm_campaign%3Dapp_ad_footer" target="_blank">
+              <img class="promo__img" src="/public/img/general/icons/google.svg" width="128px" />
+            </a>
+            <a class="promo__link" href="https://apps.apple.com/app/apple-store/id1348676585?pt=119120774&amp;ct=wallpaperscraft_site&amp;mt=8" target="_blank">
+              <img class="promo__img" src="/public/img/general/icons/app.svg" width="128px" />
+            </a>
+          </div>
+        </div>
+
+        </div>
+        <footer class="l-footer JS-Fix-ParallaxLimit">
+          <div class="l-layout">
+            <div class="footer">
+              <div class="footer__section footer__section_copyright">
+                <div class="copyright">¬© 2013‚Äì2024, WallpapersCraft</div>
+              </div>
+              <div class="footer__section footer__section_description">
+                <div class="footer-description">
+                  Desktop Wallpapers, HD Backgrounds
+                </div>
+              </div>
+              <div class="footer__section footer__section_report">
+                <a href="mailto:legal@wallpaperscraft.com">Report</a>
+              </div>
+              
+              
+              <div class="footer__section footer__section_developer">
+                <div class="developer">
+                  Develop by&nbsp;<a href="https://eastwood.com.ru/" target="_blank">Eastwood</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+
+      <div class="app-new gui-hidden gui-visible-mobile gui-landscape-mobile JS-Hint" data-hint-params="{
+          'data': {
+            'ios': {
+              'url': 'https://apps.apple.com/app/apple-store/id1348676585?pt=119120774&amp;ct=wallpaperscraft_site&amp;mt=8',
+              'icon': '/public/img/general/icons/logo-ios.svg',
+              'stars': '4.6',
+              'rating': '110k ratings',
+              'benefits': ['Exclusive wallpapers', 'Double wallpapers', 'Intuitive and user-friendly'],
+              'imagesPrefix': '/public/img/general/banners/en/ios/'
+            },
+            'android': {
+              'url': 'https://play.google.com/store/apps/details?id=com.wallpaperscraft.stylecraft',
+              'icon': '/public/img/general/icons/logo-android.svg',
+              'stars': '',
+              'rating': '',
+              'utm': {
+                'benefits': 'utm_source=wallpaperscraft_site&utm_campaign=app_ad_benefits&utm_content=benefits',
+                'wallpapers': 'utm_source=wallpaperscraft_site&utm_campaign=app_ad_wallpapers&utm_content=wallpapers'
+              },
+              'benefits': ['Exclusive wallpapers', 'Wallpapers filters', 'High quality'],
+              'imagesPrefix': '/public/img/general/banners/en/'
+            }
+          }
+        }">
+          <div class="app-new__overflow JS-Hint-Close"></div>
+          <div class="app-new__banner">
+            <div class="app-new__info">
+              <img class="app-new__logo JS-Hint-Icon" src=""/>
+              <div class="app-new__about">
+                <span class="app-new__stars">
+                  <span class="app-new__stars-value JS-Hint-Stars"></span>
+                </span>
+                <div class="app-new__rating JS-Hint-Rating"></div>
+              </div>
+              <div class="app-new__title">More wallpapers and features in&nbsp;the&nbsp;app</div>
+              <ul class="app-new__list JS-Hint-List"></ul>
+            </div>
+            <ul class="app-new__images gui-hidden JS-Hint-Images">
+              
+              <li class="app-new__image"><img class="app-new__img app-new__img_first"/></li>
+              <li class="app-new__image"><img class="app-new__img"/></li>
+              <li class="app-new__image"><img class="app-new__img"/></li>
+              <li class="app-new__image"><img class="app-new__img"/></li>
+              <li class="app-new__image"><img class="app-new__img app-new__img_last"/></li>
+            </ul>
+          <span class="app-new__close JS-Hint-Close"></span>
+          <div class="app-new__button">
+            <a class="gui-button gui-button_blue JS-Hint-Link JS-Hint-Close" href="#">Get App</a>
+          </div>
+        </div>
+
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-11053870-8"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'UA-11053870-8');
+</script>
+        <script src="/public/js/main.min.js?v=4764ef4d4"></script>
+        
+        
+    </div>
+  </body>
+</html>
+

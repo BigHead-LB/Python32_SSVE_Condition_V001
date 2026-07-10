@@ -1,0 +1,1 @@
+pyinstaller -F -w  --version-file file_version_info.txt C:\Users\Administrator\PycharmProjects\Venv_Pyinstaller1\venv\Scripts\01_auto_switch\02_siwtch_run_phoenix_ver2.py -n siwtch_run_phoenix
